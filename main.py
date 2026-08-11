@@ -41,12 +41,12 @@ def summarize():
                 {"role": "system", "content": "Act like an expert email assistant"},
                 {"role": "user", "content": prompt}
             ],
-            temperature = 0.3,
+            # temperature = 0.3,
             max_output_tokens = 512
     )
     summary = response.output_text.strip()
 
-    return jsonify({ "repsonse":summary }), 200
+    return jsonify({ "response":summary }), 200
 
 if __name__ == "__main__":
     app.run(debug=True)
